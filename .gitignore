@@ -1,0 +1,22 @@
+# Unity 생성 폴더
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Visual Studio / VSCode 관련
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+
+# macOS 시스템 파일
+.DS_Store
+
+# 에셋 메타 관련은 커밋해야 함 (제외하지 않음)
+EOF
